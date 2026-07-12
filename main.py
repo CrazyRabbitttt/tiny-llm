@@ -11,7 +11,7 @@ parser.add_argument("--draft-model", type=str, default=None)
 parser.add_argument(
     "--prompt",
     type=str,
-    default="Give me a short introduction to large language model.",
+    default="Give me a short introduction to large language model.请使用中文回复",
 )
 parser.add_argument("--solution", type=str, default="tiny_llm")
 parser.add_argument("--loader", type=str, default="week1")
